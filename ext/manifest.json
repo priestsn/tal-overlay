@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Tal Overlay — suggerimenti spettacolari",
+  "version": "1.8.0",
+  "description": "Legge la scacchiera di chess.com, interroga Stockfish in locale e disegna le mosse piu' aggressive: sacrifici, scacchi, attacchi al re.",
+  "host_permissions": [
+    "http://127.0.0.1:8188/*",
+    "http://localhost:8188/*",
+    "http://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.chess.com/*",
+        "https://chess.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "scripting"
+  ]
+}

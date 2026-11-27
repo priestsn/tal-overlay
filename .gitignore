@@ -1,0 +1,26 @@
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+
+# binari e pesi (non vanno su git)
+engine/
+maia2_models/
+build/
+ext/__pycache__/
+
+# artefatti di test
+tests/*.png
+tests/*.b64
+tests/*.ps1
+*.log
+docs/NOTE-TECNICHE.md
+
+# residui non pertinenti
+android/
+bestnets.html
+nets.html
+hermes/
+
+# note interne
+.hermes/
